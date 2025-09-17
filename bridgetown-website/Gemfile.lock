@@ -129,9 +129,9 @@ GEM
     net-http (0.6.0)
       uri
     nio4r (2.7.4)
-    nokogiri (1.17.2-arm64-darwin)
+    nokogiri (1.18.9-arm64-darwin)
       racc (~> 1.4)
-    nokogiri (1.17.2-x86_64-linux)
+    nokogiri (1.18.9-x86_64-linux-gnu)
       racc (~> 1.4)
     nokolexbor (0.5.4-arm64-darwin)
     nokolexbor (0.5.4-x86_64-linux)
@@ -145,7 +145,7 @@ GEM
     puma (6.5.0)
       nio4r (~> 2.0)
     racc (1.8.1)
-    rack (3.1.8)
+    rack (3.1.16)
     rackup (2.2.1)
       rack (>= 3)
     rake (13.2.1)
@@ -157,7 +157,7 @@ GEM
     regexp_parser (2.1.1)
     reline (0.6.0)
       io-console (~> 0.5)
-    rexml (3.4.0)
+    rexml (3.4.2)
     roda (3.87.0)
       rack
     rouge (4.5.1)
@@ -178,7 +178,7 @@ GEM
     tilt (2.4.0)
     tzinfo (2.0.6)
       concurrent-ruby (~> 1.0)
-    uri (1.0.2)
+    uri (1.0.3)
     zeitwerk (2.7.1)
 
 PLATFORMS
